@@ -22,6 +22,7 @@
 
 <img align="right" alt="coding" width="404" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
 
+
 - 🌱 I’m currently learning **Web Dev**  
 - 💻 I am currently working on an **IoT-based project**  
 
@@ -41,11 +42,15 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://www.linkedin.com/in/arpandutta2k26/" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Arpan Dutta" height="30" width="40" />
+  <a href="https://www.linkedin.com/in/arpandutta2k26/">
+    <img align="left" style="margin-right: 20px;" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
   </a>
 
+  <a href="https://www.instagram.com/romio.arpan/">
+    <img align="center" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" height="30" width="30" />
+  </a>
 </p>
+
 
 ---
   <!-- Existing icons -->
@@ -88,16 +93,28 @@
 
 ---
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arpandutta05&show_icons=true&locale=en&layout=compact" alt="arpandutta05" height="187" width="490" />
+## 📊 GitHub Stats:
+<table>
+  <tr>
+   <p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=arpandutta05&show_icons=true&count_private=true&theme=react&border_color=7F3FB&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+    alt="GitHub Stats"
+    height="900"
+    width="500"
+  />
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs?username=arpandutta05&show_count=8&layout=compact&theme=react&border_color=7F3FB&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866"
+    alt="Top Languages"
+    height="210"
+    width="400"
+  />
 </p>
 
-<p>&nbsp;
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=arpandutta05&show_icons=true&locale=en" alt="arpandutta05" height="990" width="450" />
+<p align="center">
+  <img 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=arpandutta05&theme=radical&border=7F3FB&background=0D1117"
+    alt="GitHub Streak"
+    width="900"
+  />
 </p>
-
-<p>
-  <img align="right" src="https://github-readme-streak-stats.herokuapp.com/?user=arpandutta05&" alt="arpandutta05" height="500" width="1000"  />
-</p>
-
-
