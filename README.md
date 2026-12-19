@@ -14,8 +14,6 @@
 - 💻 I’m working on an **IoT-based project**  
 - 📫 Reach me at [**arpandutta.in@gmail.com**](https://mail.google.com/mail/?view=cm&fs=1&to=arpandutta.in@gmail.com)
 
----
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/arpandutta2k26/">
@@ -66,8 +64,6 @@
   </a>
 </p>
 
----
-
 ## 📊 GitHub Stats:
 <p align="center">
   <img 
@@ -89,8 +85,6 @@
     width="900"
   />
 </p>
-
----
 
 ## 🐍 Contribution Snake
 
