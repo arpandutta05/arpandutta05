@@ -25,7 +25,6 @@
   </a>
 </p>
 
----
   <!-- Existing icons -->
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
