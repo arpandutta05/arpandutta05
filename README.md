@@ -12,6 +12,7 @@
 
 - 🌱 I’m currently learning **web development**  
 - 💻 I’m working on an **IoT-based project**  
+- 🌐 [**View my portfolio**](https://arpandutta.vercel.app/)
 - 📫 Reach me at [**arpandutta.in@gmail.com**](https://mail.google.com/mail/?view=cm&fs=1&to=arpandutta.in@gmail.com)
 
 <h3 align="left">Connect with me:</h3>
